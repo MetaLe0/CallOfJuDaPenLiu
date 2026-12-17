@@ -2,16 +2,17 @@
 '''
 @File      :   main.py
 @Author    :   MetaLeo
-@Contact   :   
+@Contact   :
 @License   :   AGPL
 @Copyright :   (C) 2020-2021
 @Desc      :   None
 '''
 
-import OlivOS
-import CallOfJuDaPenLiu
+import OlivOS  # NOQA
+import CallOfJuDaPenLiu  # NOQA
 
 import time
+
 
 class Event(object):
     def init(plugin_event, Proc):
@@ -23,7 +24,9 @@ class Event(object):
     def group_message(plugin_event, Proc):
         回复(plugin_event, Proc)
 
+
 复读记录 = {}
+
 
 def 回复(plugin_event, Proc):
     群号 = None
@@ -38,9 +41,9 @@ def 回复(plugin_event, Proc):
             群号 = str(plugin_event.data.group_id) + '|' + 群号
         else:
             群号 = None
-    if 群号 != None and 消息 != None:
+    if 群号 is not None and 消息 is not None:
         if "host_id" in plugin_event.data.__dict__:
-            if plugin_event.data.host_id != None:
+            if plugin_event.data.host_id is not None:
                 群号 = str(plugin_event.data.host_id) + '|' + 群号
         if 群号 in 复读记录:
             if 消息 == 复读记录[群号]:
@@ -52,6 +55,7 @@ def 回复(plugin_event, Proc):
                 复读记录[群号] = 消息
         else:
             复读记录[群号] = 消息
+
 
 def 直接回复(plugin_event, 消息):
     plugin_event.reply(消息)
