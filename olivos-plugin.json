@@ -1,0 +1,34 @@
+{
+  "$schema": "https://plugin.olivos.run/api/v1/feed/schemas/plugin-manifest.schema.json",
+  "schema_version": 1,
+  "namespace": "CallOfJuDaPenLiu",
+  "summary": "叠放召唤巨大喷流",
+  "description": "叠放召唤巨大喷流",
+  "category": "entertainment",
+  "tags": ["entertainment", "YGO"],
+  "license": "AGPL-3.0-only",
+  "homepage": "https://github.com/MetaLe0/CallOfJuDaPenLiu",
+  "repository": "https://github.com/MetaLe0/CallOfJuDaPenLiu",
+  "docs": "https://github.com/MetaLe0/CallOfJuDaPenLiu#readme",
+  "issues": "https://github.com/MetaLe0/CallOfJuDaPenLiu/issues",
+  "maintainers": [
+    {
+      "name": "MetaLe0",
+      "github": "MetaLe0",
+      "url": "https://github.com/MetaLe0"
+    }
+  ],
+  "compatibility": {
+    "min_olivos_svn": 95
+  },
+  "dependencies": {
+    "plugins": [],
+    "optional_plugins": [],
+    "conflicts": [],
+    "python": []
+  },
+  "release": {
+    "asset_name": "CallOfJuDaPenLiu.opk",
+    "tag_pattern": "^v?[0-9]+\\.[0-9]+\\.[0-9]+$"
+  }
+}
